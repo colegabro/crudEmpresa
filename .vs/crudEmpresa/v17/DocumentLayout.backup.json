@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\2023202060003\\source\\repos\\crudEmpresa\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B086AD86-5AC3-42A4-AF6A-1F347815317A}|crudEmpresa.csproj|c:\\users\\2023202060003\\source\\repos\\crudempresa\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B086AD86-5AC3-42A4-AF6A-1F347815317A}|crudEmpresa.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B086AD86-5AC3-42A4-AF6A-1F347815317A}|crudEmpresa.csproj|c:\\users\\2023202060003\\source\\repos\\crudempresa\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B086AD86-5AC3-42A4-AF6A-1F347815317A}|crudEmpresa.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B086AD86-5AC3-42A4-AF6A-1F347815317A}|crudEmpresa.csproj|c:\\users\\2023202060003\\source\\repos\\crudempresa\\crudempresa.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{B086AD86-5AC3-42A4-AF6A-1F347815317A}|crudEmpresa.csproj|solutionrelative:crudempresa.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B086AD86-5AC3-42A4-AF6A-1F347815317A}|crudEmpresa.csproj|c:\\users\\2023202060003\\source\\repos\\crudempresa\\controllers\\empresascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B086AD86-5AC3-42A4-AF6A-1F347815317A}|crudEmpresa.csproj|solutionrelative:controllers\\empresascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B086AD86-5AC3-42A4-AF6A-1F347815317A}|crudEmpresa.csproj|c:\\users\\2023202060003\\source\\repos\\crudempresa\\models\\dtos\\empresalistagemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B086AD86-5AC3-42A4-AF6A-1F347815317A}|crudEmpresa.csproj|solutionrelative:models\\dtos\\empresalistagemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B086AD86-5AC3-42A4-AF6A-1F347815317A}|crudEmpresa.csproj|c:\\users\\2023202060003\\source\\repos\\crudempresa\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B086AD86-5AC3-42A4-AF6A-1F347815317A}|crudEmpresa.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B086AD86-5AC3-42A4-AF6A-1F347815317A}|crudEmpresa.csproj|c:\\users\\2023202060003\\source\\repos\\crudempresa\\models\\empresa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B086AD86-5AC3-42A4-AF6A-1F347815317A}|crudEmpresa.csproj|solutionrelative:models\\empresa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B086AD86-5AC3-42A4-AF6A-1F347815317A}|crudEmpresa.csproj|c:\\users\\2023202060003\\source\\repos\\crudempresa\\crudempresa.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{B086AD86-5AC3-42A4-AF6A-1F347815317A}|crudEmpresa.csproj|solutionrelative:crudempresa.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "crudEmpresa.http",
+              "DocumentMoniker": "C:\\Users\\2023202060003\\source\\repos\\crudEmpresa\\crudEmpresa.http",
+              "RelativeDocumentMoniker": "crudEmpresa.http",
+              "ToolTip": "C:\\Users\\2023202060003\\source\\repos\\crudEmpresa\\crudEmpresa.http",
+              "RelativeToolTip": "crudEmpresa.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-10-01T01:12:03.117Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmpresasController.cs",
+              "DocumentMoniker": "C:\\Users\\2023202060003\\source\\repos\\crudEmpresa\\Controllers\\EmpresasController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EmpresasController.cs",
+              "ToolTip": "C:\\Users\\2023202060003\\source\\repos\\crudEmpresa\\Controllers\\EmpresasController.cs",
+              "RelativeToolTip": "Controllers\\EmpresasController.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAwwF8AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T01:09:06.978Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EmpresaListagemDto.cs",
+              "DocumentMoniker": "C:\\Users\\2023202060003\\source\\repos\\crudEmpresa\\Models\\Dtos\\EmpresaListagemDto.cs",
+              "RelativeDocumentMoniker": "Models\\Dtos\\EmpresaListagemDto.cs",
+              "ToolTip": "C:\\Users\\2023202060003\\source\\repos\\crudEmpresa\\Models\\Dtos\\EmpresaListagemDto.cs",
+              "RelativeToolTip": "Models\\Dtos\\EmpresaListagemDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T01:07:46.121Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\2023202060003\\source\\repos\\crudEmpresa\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\2023202060003\\source\\repos\\crudEmpresa\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T23:59:02.5Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\2023202060003\\source\\repos\\crudEmpresa\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\2023202060003\\source\\repos\\crudEmpresa\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-30T23:56:14.611Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\2023202060003\\source\\repos\\crudEmpresa\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\2023202060003\\source\\repos\\crudEmpresa\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T23:55:01.288Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Empresa.cs",
+              "DocumentMoniker": "C:\\Users\\2023202060003\\source\\repos\\crudEmpresa\\Models\\Empresa.cs",
+              "RelativeDocumentMoniker": "Models\\Empresa.cs",
+              "ToolTip": "C:\\Users\\2023202060003\\source\\repos\\crudEmpresa\\Models\\Empresa.cs",
+              "RelativeToolTip": "Models\\Empresa.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAowCwAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T23:20:51.274Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "crudEmpresa",
+              "DocumentMoniker": "C:\\Users\\2023202060003\\source\\repos\\crudEmpresa\\crudEmpresa.csproj",
+              "RelativeDocumentMoniker": "crudEmpresa.csproj",
+              "ToolTip": "C:\\Users\\2023202060003\\source\\repos\\crudEmpresa\\crudEmpresa.csproj",
+              "RelativeToolTip": "crudEmpresa.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-30T23:20:50.421Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
